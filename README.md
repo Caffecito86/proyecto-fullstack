@@ -81,7 +81,7 @@ Estados de matrícula: `pendiente → confirmada → completada`, y `cancelada` 
 - **CORS** restringido a los orígenes de `CORS_ORIGINS`, `helmet` y límite de intentos en `/api/auth`.
 - El registro público nunca crea administradores.
 
-## Despliegue
+## Despliegues
 
 1. **MongoDB Atlas**: crea un cluster gratuito, un usuario de base de datos y permite el acceso de red (`0.0.0.0/0` o las IP de Render). Copia la cadena `mongodb+srv://...`.
 2. **Backend en Render** (Web Service, directorio raíz `backend`):
